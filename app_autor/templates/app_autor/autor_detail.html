@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ autor.nombre }}{% endblock %}
+
+{% block content %}
+  <h1>{{ autor.nombre }}</h1>
+  {% if autor.correo %}<p><strong>Correo:</strong> {{ autor.correo }}</p>{% endif %}
+  {% if autor.biografia %}<p>{{ autor.biografia }}</p>{% endif %}
+  <p><a href="{% url 'app_autor:autor_list' %}">Volver a la lista</a></p>
+{% endblock %}

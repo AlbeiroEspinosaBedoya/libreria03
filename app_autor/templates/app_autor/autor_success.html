@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block title %}Autor creado{% endblock %}
+
+{% block content %}
+  <h1>Autor creado</h1>
+  <p>El autor <strong>{{ autor.nombre }}</strong> ha sido creado correctamente.</p>
+  <p><a href="{% url 'app_autor:autor_detail' autor.id %}">Ver detalle</a> · <a href="{% url 'app_autor:autor_list' %}">Volver a la lista</a></p>
+{% endblock %}

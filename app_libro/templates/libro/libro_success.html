@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block title %}Libro creado{% endblock %}
+
+{% block content %}
+  <h1>Libro creado</h1>
+  <p>El libro <strong>{{ libro.titulo }}</strong> ha sido creado correctamente.</p>
+  <p><a href="{% url 'app_libro:libro_detail' libro.id %}">Ver detalle</a> · <a href="{% url 'app_libro:libro_list' %}">Volver a la lista</a></p>
+{% endblock %}

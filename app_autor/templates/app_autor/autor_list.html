@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}Autores{% endblock %}
+
+{% block content %}
+  <h1>Autores</h1>
+  <p><a class="btn" href="{% url 'app_autor:autor_create' %}">Crear nuevo autor</a></p>
+  {% if autores %}
+    <ul>
+      {% for autor in autores %}
+        <li><a href="{% url 'app_autor:autor_detail' autor.id %}">{{ autor.nombre }}</a></li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No hay autores aún.</p>
+  {% endif %}
+{% endblock %}
